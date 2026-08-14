@@ -15,7 +15,7 @@ LABEL org.opencontainers.image.title="Go" \
 RUN set -xe; \
     \
     pkg update; \
-    pkg install -U go${GOVER}; \
+    pkg install go${GOVER}; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
