@@ -22,3 +22,10 @@ build:
         GOVER: "126"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
+    - tag: 15.1-127
+      containerfile: Containerfile
+      args:
+        FREEBSD_RELEASE: "15.1"
+        GOVER: "127"
+        NO_PKGCLEAN: "1"
+      cache_dirs: ["pkgcache0:/var/cache/pkg"]
